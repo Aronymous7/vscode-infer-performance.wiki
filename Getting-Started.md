@@ -1,8 +1,10 @@
 # Getting Started
 
+**Note that this extension currently only works on Unix systems!**
+
 ## First Steps
 
-- Make sure you have Node.js and a package manager (NPM, Yarn, ...), and Git installed.
+- Make sure you have [Infer](https://fbinfer.com/docs/getting-started), Git, and Node.js + NPM installed.
 - Clone the repository to your local workspace: `git clone https://github.com/Aronymous7/vscode-infer-performance.git` (HTTPS) or `git clone git@github.com:Aronymous7/vscode-infer-performance.git` (SSH)
 - Open the folder in VSCode and run `npm install`.
 
