@@ -13,7 +13,7 @@ The provider can be registered using the VSCode API command `languages.registerC
 
 ## Usage in this Extension
 
-The CodeLenses used in this extension are created, saved and disposed via the [CodeLens controller](https://github.com/Aronymous7/vscode-infer-performance/blob/master/src/codeLens/codelensController.ts). There are two different types of CodeLenses that are created for every Java method in the source code: [detail/history CodeLenses](https://github.com/Aronymous7/vscode-infer-performance/blob/master/src/codeLens/detailCodelensProvider.ts) and [history CodeLenses](https://github.com/Aronymous7/vscode-infer-performance/blob/master/src/codeLens/overviewCodelensProvider.ts).
+The CodeLenses used in this extension are created, saved and disposed via the [CodeLens controller](https://github.com/Aronymous7/vscode-infer-performance/blob/master/src/codeLens/codelensController.ts). There are two different types of CodeLenses that are created for every Java method in the source code: [detail/history CodeLenses](https://github.com/Aronymous7/vscode-infer-performance/blob/master/src/codeLens/detailCodelensProvider.ts) and [overview CodeLenses](https://github.com/Aronymous7/vscode-infer-performance/blob/master/src/codeLens/overviewCodelensProvider.ts).
 
 ### Detail/History CodeLenses
 
