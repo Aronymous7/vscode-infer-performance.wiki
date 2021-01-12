@@ -1,4 +1,4 @@
-# VSCode Extension Basics
+# VSCode Extension Development Basics
 
 ## Development Tools
 

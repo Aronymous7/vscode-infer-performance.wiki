@@ -22,4 +22,4 @@ Useful resources:
 
 ---
 
-Continue with: [[VSCode Extension Basics|VSCode Extension Basics]]
+Continue with: [[Usage of Infer|Usage of Infer]]

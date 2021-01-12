@@ -3,8 +3,8 @@
 ## Basics
 
 - [[Getting Started|Getting Started]]
-- [[VSCode Extension Basics|VSCode Extension Basics|]]
 - [[Usage of Infer|Usage of Infer]]
+- [[VSCode Extension Development Basics|VSCode Extension Development Basics|]]
 
 ## VSCode Tools and their Usage
 
